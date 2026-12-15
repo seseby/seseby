@@ -4,9 +4,9 @@
 
 <div align="center">
 
-### 🛡️ Ciberseguridad | Pentesting | Administración de Sistemas
+### Soporte IT | Administración de Sistemas | Ciberseguridad
 
-Enfocado en el aprendizaje práctico, los laboratorios y la documentación técnica.
+Técnico en SMR · Estudiante de ASIR · Girona, España
 
 </div>
 
@@ -14,78 +14,65 @@ Enfocado en el aprendizaje práctico, los laboratorios y la documentación técn
 
 ## 🚀 Sobre mí
 
-Estoy desarrollando mis conocimientos mediante laboratorios prácticos de pentesting, hardening de Linux, análisis de vulnerabilidades web y monitorización de eventos de seguridad. Me gusta documentar los procedimientos, analizar los resultados y comprender tanto la explotación de vulnerabilidades como las medidas necesarias para mitigarlas.
+Soy técnico en Sistemas Microinformáticos y Redes (SMR) y actualmente curso ASIR en La Salle FP Online. Me interesa la administración de sistemas, la resolución de incidencias informáticas y la automatización, con el objetivo de especializarme progresivamente en ciberseguridad.
 
-**Formación complementaria:** Introducción a Linux — Hack4u.
-- 🐧 **Introducción a Linux** – [Hack4u.io](https://hack4u.io/) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black) ![Hack4u](https://img.shields.io/badge/Hack4u-s4vitar-red?style=flat-square)
-- 👨‍🏫 **Instructor:** Marcelo Vázquez [S4vitar](https://github.com/s4vitar)
-
----
+Desarrollo mis conocimientos mediante laboratorios prácticos y proyectos propios, documentando procedimientos, incidencias, resultados y soluciones.
 
 ## 📌 Proyectos destacados
 
+### 🐧 [Administración de sistemas Linux y automatización](https://github.com/seseby/ASIR)
+
+Laboratorios de ASIR sobre administración de sistemas operativos:
+
+- Configuración de RAID 1, cuotas de disco, usuarios y permisos.
+- Autenticación SSH mediante claves y configuración segura del acceso.
+- Gestión de procesos, señales y registros del sistema.
+- Scripting Bash para filtrar, procesar y analizar logs.
+
 ### 🛡️ [Cybersecurity Homelab](https://github.com/seseby/homelab-cybersecurity-portafolio)
 
-Laboratorio de ciberseguridad defensiva en Linux que incluye:
+Laboratorio de seguridad defensiva en Linux: hardening de SSH, UFW, Nginx con HTTPS, Fail2ban y monitorización de eventos con Wazuh.
 
-- Hardening de SSH y configuración del firewall UFW.
-- Configuración de HTTPS con Nginx.
-- Protección frente a ataques de fuerza bruta con Fail2ban.
-- Automatización de copias de seguridad.
+### 🗄️ [SportHub Alliance — ETL](https://github.com/seseby/ASIR/tree/main/%F0%9F%93%81%20M02%20-%20Gesti%C3%B3n%20de%20bases%20de%20datos/ENDTERM%20-%20SportHub%20Alliance)
+
+Proyecto académico de migración de 19 tablas entre MariaDB y PostgreSQL mediante CSV, procedimientos almacenados, SQL dinámico y validación de datos.
 
 ### 🔎 [CTF & Pentesting Writeups](https://github.com/seseby/Writeups)
 
-**Writeups publicados** sobre laboratorios de pentesting y retos de seguridad en entornos controlados.
+Documentación de laboratorios de seguridad en entornos controlados: análisis de vulnerabilidades web, SQL Injection, autenticación y medidas de mitigación.
 
-- SQL Injection y análisis de vulnerabilidades web.
-- Bypass de autenticación y análisis de mecanismos MFA.
-- Enumeración y explotación de vulnerabilidades.
-- Documentación de evidencias técnicas, impacto y recomendaciones de mitigación.
+### 📊 [Análisis de reservas hoteleras](https://github.com/seseby/ASIR/tree/main/%F0%9F%93%81%20M04%20-%20Lenguajes%20de%20marcas%20y%20sistemas%20de%20gesti%C3%B3n/MIDTERM%20-%20An%C3%A1lisis%20de%20reservas%20hoteleras)
 
-### 📚 [ASIR Vault](https://github.com/seseby/ASIR)
+Validación y transformación de datos con XML, XSD, XPath y XSLT, y visualización mediante Tableau Public.
 
-Repositorio de proyectos sobre administración de sistemas, Linux, redes y scripting.
+[Ver portfolio completo de ASIR](https://github.com/seseby/ASIR)
 
 ---
 
 ## 🛠️ Tecnologías y herramientas
 
-### 🐧 Sistemas y redes
+| Área | Tecnologías y conocimientos |
+| :--- | :--- |
+| Microinformática y soporte IT | Hardware, Windows, Linux, diagnóstico y resolución de incidencias |
+| Sistemas y virtualización | Ubuntu, SSH, RAID, usuarios y permisos, VMware |
+| Redes | TCP/IP, DNS, DHCP, subnetting, routing |
+| Automatización y scripting | Bash, SQL |
+| Bases de datos | MariaDB, PostgreSQL, MySQL |
+| Ciberseguridad | Wazuh, UFW, Fail2ban, Nmap, Burp Suite, Nginx |
+| Documentación y control de versiones | Git, GitHub, Markdown, Obsidian |
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+---
 
-### 🔐 Ciberseguridad
+## 🎓 Formación
 
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-214478?style=flat-square)
-![Wazuh](https://img.shields.io/badge/Wazuh-3AABE6?style=flat-square&logo=wazuh&logoColor=white)
-![SQLmap](https://img.shields.io/badge/sqlmap-4479A1?style=flat-square)
-![Fail2ban](https://img.shields.io/badge/Fail2ban-333333?style=flat-square)
-
-### 🌐 Redes y desarrollo web
-
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-blue?style=flat-square)
-![DNS](https://img.shields.io/badge/DNS-blue?style=flat-square)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### 💻 Programación y herramientas de trabajo
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-483699?style=flat-square&logo=obsidian&logoColor=white)
+- **ASIR — Administración de Sistemas Informáticos en Red:** La Salle FP Online (en curso desde febrero de 2026).
+- **SMR — Sistemas Microinformáticos y Redes:** finalizado.
+- **TryHackMe — Pre Security:** ruta completada.
+- **Hack4u — Introducción a Linux:** 15 horas.
 
 ---
 
 ## 📫 Contacto
 
 - 💼 **LinkedIn:** [Sebastian Cristea](https://www.linkedin.com/in/sebastiancristeaa)
-- 💻 **GitHub:** [@seseby](https://github.com/seseby)
 
