@@ -20,7 +20,7 @@ Desarrollo mis conocimientos mediante laboratorios prácticos y proyectos propio
 
 ## 📌 Proyectos destacados
 
-### 🐧 [Administración de sistemas Linux y automatización]([https://github.com/seseby/ASIR](https://github.com/seseby/ASIR))
+### 🐧 [Administración de sistemas Linux y automatización]([https://github.com/seseby/ASIR](https://github.com/seseby/ASIR])
 
 Laboratorios de ASIR sobre administración de sistemas operativos:
 
