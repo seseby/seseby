@@ -17,7 +17,7 @@ Me interesa la ciberseguridad defensiva, especialmente cómo investigar incident
 
 ### [Cybersecurity Homelab](https://github.com/seseby/homelab-cybersecurity-portafolio)
 
-En un ejercicio de exposición controlada de archivos, Wazuh detectó el reconocimiento web. Para confirmar qué archivos se habían descargado, tuve que contrastar las alertas con los registros de Nginx. Documenté la investigación y las pruebas de cierre en el [informe de incidente](https://github.com/seseby/homelab-cybersecurity-portafolio/blob/main/INCIDENT-REPORT.md).
+En un ejercicio de exposición controlada de archivos, Wazuh detectó el reconocimiento web. Para confirmar qué archivos se habían descargado, tuve que contrastar las alertas con los registros de Nginx. Documenté la investigación y las pruebas de cierre en el [informe de incidente](https://github.com/seseby/homelab-cybersecurity-portafolio/blob/main/incident-reports/web-exposure.md).
 
 ### [Vulnera](https://github.com/seseby/Vulnera)
 
