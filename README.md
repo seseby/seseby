@@ -1,54 +1,42 @@
-[![Banner de Fastfetch de Sebastian Cristea](banner.svg)](https://github.com/seseby)
-
 <h1 align="center">Sebastian Cristea</h1>
 
-<p align="center"><strong>Soporte IT · Administración de sistemas · Ciberseguridad</strong><br>
-Técnico en SMR · Estudiante de ASIR · Girona, España</p>
-
 <p align="center">
-  <strong><a href="https://www.linkedin.com/in/sebastiancristeaa">LinkedIn</a></strong> ·
-  <a href="https://github.com/seseby/ASIR">Portfolio de ASIR</a> ·
-  <a href="https://vulnera-ble.vercel.app/">Probar Vulnera</a>
+  <strong>Administración de sistemas · Redes · Ciberseguridad defensiva</strong><br>
+  Técnico en Sistemas Microinformáticos y Redes (SMR/SMX) · Estudiante de ASIR · Girona, España
 </p>
 
-Me interesa la ciberseguridad defensiva, especialmente cómo investigar incidentes a partir de los registros de un servidor. En mi laboratorio trabajo con Linux y Wazuh, automatizo tareas con Bash y documento las pruebas que hago para comprobar si cada medida funciona.
+<p align="center">
+  <a href="https://seseby.github.io/"><strong>Portfolio</strong></a> ·
+  <a href="https://seseby.github.io/assets/Sebastian-Cristea-CV.pdf">CV en PDF</a> ·
+  <a href="https://www.linkedin.com/in/sebastian-cristea-10438a1b5/">LinkedIn</a> ·
+  <a href="https://seseby.github.io/#contacto">Contacto</a>
+</p>
 
-## Proyectos destacados
+En mis prácticas de soporte informático aprendí a documentar los pasos que resolvían cada incidencia. Ahora estudio ASIR en La Salle FP Online y uso mi laboratorio Linux para investigar alertas y comprobar si las medidas que aplico funcionan.
 
-### [Cybersecurity Homelab](https://github.com/seseby/homelab-cybersecurity-portafolio)
+Busco una oportunidad junior en **soporte IT, administración de sistemas o análisis de alertas en un SOC**.
 
-En un ejercicio de exposición controlada de archivos, Wazuh detectó el reconocimiento web. Para confirmar qué archivos se habían descargado, tuve que contrastar las alertas con los registros de Nginx. Documenté la investigación y las pruebas de cierre en el [informe de incidente](https://github.com/seseby/homelab-cybersecurity-portafolio/blob/main/incident-reports/web-exposure.md).
+## Investigaciones de seguridad
 
-### [Vulnera](https://github.com/seseby/Vulnera)
+### [Wazuh y Nginx · ¿Qué archivos se descargaron?](https://github.com/seseby/homelab-cybersecurity-portafolio/blob/main/incident-reports/web-exposure.md)
 
-Desarrollé un buscador de vulnerabilidades con JavaScript y la API de la base de datos europea EUVD, gestionada por ENISA. Permite buscar por CVE o palabra clave, filtrar por severidad y consultar la ficha oficial de cada resultado. [Abrir la aplicación](https://vulnera-ble.vercel.app/).
+En un ejercicio controlado dejé dos archivos de despliegue en un servidor web. Wazuh detectó el reconocimiento, pero para identificar las descargas tuve que contrastar las alertas con los registros de Nginx. Tras retirar los archivos, comprobé que ambas rutas devolvían `404` y que la portada seguía respondiendo con `200`.
 
-### [CTF y writeups de pentesting](https://github.com/seseby/Writeups)
+[Arquitectura del homelab](https://github.com/seseby/homelab-cybersecurity-portafolio#arquitectura-del-laboratorio) · [Alerta y evidencias en Wazuh](https://github.com/seseby/homelab-cybersecurity-portafolio/blob/main/docs/06-wazuh-siem.md)
 
-Documento cómo analizo vulnerabilidades web en entornos controlados, desde fallos de autenticación hasta inyecciones SQL. Incluyo las medidas que ayudarían a prevenir cada problema.
+### [Brutus · ¿Qué acceso SSH abrió una terminal?](https://github.com/seseby/Writeups/blob/main/hackthebox/brutus/README.md)
 
-### [Administración de sistemas Linux](https://github.com/seseby/ASIR/tree/main/%F0%9F%93%81%20M01%20-%20Implantaci%C3%B3n%20de%20sistemas%20operativos/ENDTERM%20-%20Administraci%C3%B3n%20Linux)
+En este reto forense de Hack The Box, SSH registró dos autenticaciones correctas de `root` desde la misma IP. Comparé `auth.log` y `wtmp` en UTC para identificar cuál abrió una sesión interactiva. Después reconstruí cuándo se creó una cuenta y cuándo recibió permisos de administración.
 
-Configuré dos máquinas Ubuntu con acceso SSH mediante claves, almacenamiento RAID 1 y cuotas de disco. También escribí scripts en Bash para filtrar registros y contar eventos por servicio.
+[Más investigaciones y laboratorios de seguridad](https://github.com/seseby/Writeups)
 
-### [Portfolio de ASIR](https://github.com/seseby/ASIR)
+## Sistemas, automatización y desarrollo
 
-Recopilo mis prácticas y proyectos por módulo, entre ellos la migración automatizada de 19 tablas entre MariaDB y PostgreSQL y el análisis de reservas hoteleras con XML y Tableau.
-
-## Tecnologías y herramientas
-
-| Área | Herramientas y conocimientos |
+| Proyecto | Qué hice |
 | --- | --- |
-| Seguridad y monitorización | Wazuh, UFW, Fail2ban, Nmap, Burp Suite |
-| Sistemas y soporte IT | Ubuntu, Windows, VMware, SSH, RAID, diagnóstico de hardware |
-| Redes y servicios | TCP/IP, DNS, DHCP, subredes, enrutamiento, Nginx, HTTPS |
-| Automatización y datos | Bash, SQL, MariaDB, PostgreSQL, MySQL |
-| Desarrollo web | HTML, CSS, JavaScript, APIs REST, Vercel |
-| Documentación y versiones | Git, GitHub, Markdown, Obsidian |
+| [Redes con Ubuntu](https://github.com/seseby/ASIR/blob/main/%F0%9F%93%81%20M01%20-%20Implantaci%C3%B3n%20de%20sistemas%20operativos/MIDLAB/README.md) | Dividí una red `/23` en dos `/24`, configuré un equipo como router y comprobé el recorrido del tráfico con `mtr`. |
+| [Copias de seguridad con Bash](https://github.com/seseby/homelab-cybersecurity-portafolio/blob/main/scripts/backup-homelab.sh) | Programé copias diarias con `cron` y documenté una [prueba de restauración en un directorio temporal](https://github.com/seseby/homelab-cybersecurity-portafolio/blob/main/docs/05-backup-restore.md). |
+| [SportHub Alliance](https://github.com/seseby/ASIR/blob/main/%F0%9F%93%81%20M02%20-%20Gesti%C3%B3n%20de%20bases%20de%20datos/ENDTERM%20-%20SportHub%20Alliance/README.md) | Automaticé la migración de 19 tablas de MariaDB a PostgreSQL y comparé los recuentos en ambos motores. |
+| [Vulnera](https://github.com/seseby/Vulnera) | Desarrollé un [buscador de vulnerabilidades](https://vulnera-ble.vercel.app/) en JavaScript con datos de EUVD, gestionada por ENISA. Los contadores por severidad abarcan todas las páginas de resultados. |
 
-## Formación
-
-- **Administración de Sistemas Informáticos en Red (ASIR)** · La Salle FP Online · En curso desde febrero de 2026
-- **Sistemas Microinformáticos y Redes (SMR)** · Titulación finalizada
-- **Pre Security** · TryHackMe · Ruta completada
-- **Introducción a Linux** · Hack4u · 15 horas
+[Ver todas mis prácticas de ASIR](https://github.com/seseby/ASIR) · [Código de mi portfolio](https://github.com/seseby/seseby.github.io)
