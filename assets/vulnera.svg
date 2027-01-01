@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Búsqueda de vulnerabilidades</title>
+  <rect x=".5" y=".5" width="31" height="31" rx="7" fill="#19151e" stroke="#64412c"/>
+  <g fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#ffb237" d="m15 5 9 3v6c0 1.6-.3 3-.8 4.3M17 24l-2 2c-6-4-9-8-9-12V8z"/>
+    <circle cx="16" cy="15" r="4.3" stroke="#fff1d2"/>
+    <path stroke="#fff1d2" d="m19 18 7 7"/>
+  </g>
+</svg>

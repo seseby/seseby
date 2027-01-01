@@ -1,19 +1,20 @@
-<h1 align="center">Hola, soy Sebastian Cristea 👋</h1>
-
 <p align="center">
-  <samp>Sistemas · Redes · Ciberseguridad</samp>
+  <img src="./assets/girona.svg" width="100%" alt="Sebastian Cristea (seseby) · Sistemas, redes y ciberseguridad. Girona al atardecer en pixel art.">
 </p>
 
-Vivo en Girona, soy técnico en **Sistemas Microinformáticos y Redes** y ahora estudio **ASIR**.
+¡Hola! Soy **Sebastian** y vivo en Girona. Estudio **ASIR** y soy técnico en Sistemas Microinformáticos y Redes.
 
-Me gusta entender cómo se comunican los equipos de una red y qué pistas dejan cuando algo va mal. A veces empiezo con una alerta de Wazuh y acabo leyendo los registros de Nginx para reconstruir lo que pasó.
+Me gusta montar servicios en Linux y ponerlos a prueba. En [un experimento con Wazuh y Nginx](https://github.com/seseby/homelab-cybersecurity-portafolio/blob/main/incident-reports/web-exposure.md) dejé dos archivos expuestos a propósito para comprobar si podía detectar las descargas.
 
-## En mi GitHub
+### En mi GitHub
 
-- **[Homelab](https://github.com/seseby/homelab-cybersecurity-portafolio)** · Mi laboratorio de servidores Linux, monitorización y automatización con Bash.
-- **[Writeups](https://github.com/seseby/Writeups)** · Cómo resuelvo retos de seguridad web y análisis forense.
-- **[Vulnera](https://github.com/seseby/Vulnera)** · Mi buscador de vulnerabilidades en JavaScript con datos de ENISA.
-- **[ASIR](https://github.com/seseby/ASIR)** · Mis prácticas de administración de sistemas, redes y bases de datos.
+<a href="https://github.com/seseby/homelab-cybersecurity-portafolio"><img src="./assets/homelab.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;<strong>Homelab</strong></a> · Mi laboratorio de Linux, monitorización y automatización con Bash.
+
+<a href="https://github.com/seseby/Writeups"><img src="./assets/writeups.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;<strong>Writeups</strong></a> · Cómo resuelvo retos de seguridad web y análisis forense.
+
+<a href="https://github.com/seseby/Vulnera"><img src="./assets/vulnera.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;<strong>Vulnera</strong></a> · Mi buscador de vulnerabilidades con datos de ENISA.
+
+<a href="https://github.com/seseby/ASIR"><img src="./assets/asir.svg" width="26" height="26" align="absmiddle" alt=""> &nbsp;<strong>ASIR</strong></a> · Mis prácticas de redes, sistemas y bases de datos.
 
 <p align="center">
   <a href="https://seseby.github.io/">Mi web</a> &nbsp;·&nbsp;

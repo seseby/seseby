@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <title>Servidores</title>
+  <rect x=".5" y=".5" width="31" height="31" rx="7" fill="#19151e" stroke="#64412c"/>
+  <g fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path stroke="#ffb237" d="M7 6h18v8H7zM7 18h18v8H7z"/>
+    <path stroke="#fff1d2" d="M11 10h1m-1 12h1"/>
+    <path stroke="#ffb237" d="M18 10h3m-3 12h3"/>
+  </g>
+</svg>
